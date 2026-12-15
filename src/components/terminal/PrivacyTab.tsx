@@ -201,7 +201,7 @@ export function PrivacyTab() {
             # {activeDoc === "privacy" ? "Privacy Policy" : "Terms of Service"}
           </div>
           <div className="text-xs text-white/40 font-[family-name:var(--font-mono)] mt-1">
-            Effective: 2026-03-01 | Last updated: 2026-12-14
+            Effective: 2026-03-01 | Last updated: 2026-12-15
           </div>
         </div>
 
