@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
-import { ARTICLES } from "@/lib/blog-data";
+import { FOOTER_ARTICLES } from "@/lib/footer-articles";
 import { MetaStripIcon } from "@/components/shared/Logo";
 import { useLocale, useMessages } from "@/components/i18n/LocaleProvider";
 import { TRANSLATED_TOOL_SLUGS, localePath } from "@/lib/i18n";
@@ -81,7 +81,7 @@ export function Footer() {
               />
             </FadeIn>
             <FadeIn revealed={revealed} delay={0.2} className="lg:col-span-3">
-              <LinkColumn label={m.articles} links={ARTICLES.slice(0, 6).map((a) => ({ label: a.title, href: `/blog/${a.slug}` }))} />
+              <LinkColumn label={m.articles} links={FOOTER_ARTICLES.map((a) => ({ label: a.title, href: `/blog/${a.slug}` }))} />
             </FadeIn>
             <FadeIn revealed={revealed} delay={0.3} className="lg:col-span-2">
               <LinkColumn label={m.site} links={site(m, home)} />
