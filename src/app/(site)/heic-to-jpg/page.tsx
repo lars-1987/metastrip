@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { TopNav } from "@/components/v3/ui/TopNav";
 import { Footer } from "@/components/v3/ui/Footer";
+import { relatedTools } from "@/lib/related-tools";
 import { ConverterTool } from "@/components/converter/ConverterTool";
 import { BATCH_LIMIT } from "@/lib/constants";
 import { OG_IMAGE } from "@/lib/og";
@@ -186,6 +187,15 @@ export default function HeicToJpgPage() {
               <p>
                 MetaStrip is open source, so you can read exactly what it does on{" "}
                 <a href="https://github.com/lars-1987/metastrip" className={linkClass} target="_blank" rel="noopener noreferrer">GitHub</a>.
+              </p>
+              <p>
+                Related tools:{" "}
+                {relatedTools("heic-to-jpg", "en").map((r, i) => (
+                  <span key={r.slug}>
+                    {i > 0 && " · "}
+                    <Link href={r.href} className={linkClass}>{r.label}</Link>
+                  </span>
+                ))}
               </p>
             </Section>
 

@@ -258,6 +258,7 @@ export const es: Messages = {
     field: "Campo",
     example: "Valor de ejemplo",
     formats: "Formatos compatibles",
+    related: "Herramientas relacionadas",
     footer: "metastrip v3.0; eliminación de metadatos con la privacidad primero; todo se procesa en tu navegador",
     features: ["Eliminación de metadatos en el navegador", "Sin subir archivos", "Eliminación de EXIF, IPTC y XMP", "Eliminación de la ubicación GPS", "Eliminación de metadatos de IA"],
   },

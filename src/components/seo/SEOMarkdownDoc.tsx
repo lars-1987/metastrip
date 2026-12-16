@@ -1,14 +1,19 @@
 "use client";
 
 import type { SEOPageConfig } from "@/lib/seo-configs";
-import { useMessages } from "@/components/i18n/LocaleProvider";
+import Link from "next/link";
+import { useLocale, useMessages } from "@/components/i18n/LocaleProvider";
+import { relatedTools } from "@/lib/related-tools";
 
 interface SEOMarkdownDocProps {
   config: SEOPageConfig;
 }
 
 export function SEOMarkdownDoc({ config }: SEOMarkdownDocProps) {
-  const m = useMessages().seoDoc;
+  const messages = useMessages();
+  const m = messages.seoDoc;
+  const locale = useLocale();
+  const related = relatedTools(config.slug, locale, messages.footer.toolLinks);
   return (
     <div className="rounded-xl border border-[var(--border-strong)] bg-[#0c0c0e] overflow-hidden shadow-2xl">
       {/* Title bar, styled as a file header */}
@@ -141,6 +146,22 @@ export function SEOMarkdownDoc({ config }: SEOMarkdownDocProps) {
               {p}
             </p>
           ))}
+          {related.length > 0 && (
+            <p className="text-[color:var(--text-secondary)] text-[13px] leading-[1.8]">
+              {m.related}:{" "}
+              {related.map((r, i) => (
+                <span key={r.slug}>
+                  {i > 0 && " · "}
+                  <Link
+                    href={r.href}
+                    className="text-[color:var(--text)] underline decoration-[var(--border-strong)] underline-offset-2 hover:decoration-[var(--text)]"
+                  >
+                    {r.label}
+                  </Link>
+                </span>
+              ))}
+            </p>
+          )}
         </div>
 
         {/* Footer */}
