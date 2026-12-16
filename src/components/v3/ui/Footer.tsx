@@ -6,22 +6,11 @@ import { ARTICLES } from "@/lib/blog-data";
 import { MetaStripIcon } from "@/components/shared/Logo";
 import { useLocale, useMessages } from "@/components/i18n/LocaleProvider";
 import { TRANSLATED_TOOL_SLUGS, localePath } from "@/lib/i18n";
+import { TOOL_PAGES } from "@/lib/related-tools";
 
 /** Recycled from V2 — brand + link columns + badges, with the blur fade-in. */
 
-const TOOLS = [
-  { label: "Remove metadata from photos", href: "/remove-metadata-from-photos" },
-  { label: "HEIC to JPG converter", href: "/heic-to-jpg" },
-  { label: "Strip EXIF data", href: "/strip-exif-data" },
-  { label: "Remove GPS from photos", href: "/remove-gps-location-from-photos" },
-  { label: "Remove author from PDF", href: "/remove-author-from-pdf" },
-  { label: "Check PDF metadata", href: "/check-pdf-metadata" },
-  { label: "Strip Word document metadata", href: "/strip-metadata-from-word-document" },
-  { label: "Remove C2PA metadata", href: "/remove-c2pa-metadata" },
-  { label: "Remove LinkedIn CR label", href: "/remove-content-credentials-linkedin" },
-  { label: "Remove AI metadata", href: "/remove-ai-metadata" },
-  { label: "Remove metadata before sharing", href: "/remove-metadata-before-sharing" },
-];
+const TOOLS = TOOL_PAGES.map((t) => ({ label: t.label, href: `/${t.slug}` }));
 
 type FooterText = ReturnType<typeof useMessages>["footer"];
 const site = (m: FooterText, home: string) => [

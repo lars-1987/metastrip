@@ -258,6 +258,7 @@ export const de: Messages = {
     field: "Feld",
     example: "Beispielwert",
     formats: "Unterstützte Formate",
+    related: "Verwandte Tools",
     footer: "metastrip v3.0; Metadaten entfernen mit Datenschutz zuerst; alles wird in deinem Browser verarbeitet",
     features: ["Metadaten im Browser entfernen", "Kein Datei-Upload nötig", "EXIF, IPTC und XMP entfernen", "GPS-Standort entfernen", "KI-Metadaten entfernen"],
   },

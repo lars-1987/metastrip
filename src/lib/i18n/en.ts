@@ -226,6 +226,7 @@ export const en = {
     field: "Field",
     example: "Example value",
     formats: "Supported formats",
+    related: "Related tools",
     footer: "metastrip v3.0; privacy-first metadata removal; all processing happens in your browser",
     features: ["Client-side metadata removal", "No file upload required", "EXIF, IPTC, XMP removal", "GPS location stripping", "AI metadata removal"],
   },
