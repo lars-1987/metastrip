@@ -11,7 +11,7 @@ export function SEOMarkdownDoc({ config }: SEOMarkdownDocProps) {
   const m = useMessages().seoDoc;
   return (
     <div className="rounded-xl border border-[var(--border-strong)] bg-[#0c0c0e] overflow-hidden shadow-2xl">
-      {/* Title bar — looks like a file header */}
+      {/* Title bar, styled as a file header */}
       <div className="flex items-center gap-2 px-4 py-2.5 bg-[var(--surface)] border-b border-[var(--border)]">
         <div className="flex items-center gap-1.5">
           <div className="w-2.5 h-2.5 rounded-full bg-[#ff5f57]" />
@@ -25,9 +25,10 @@ export function SEOMarkdownDoc({ config }: SEOMarkdownDocProps) {
 
       {/* Markdown content */}
       <div className="p-6 md:p-8 font-[family-name:var(--font-mono)] text-sm leading-relaxed">
-        {/* H1 — page title */}
+        {/* Page title. The # and ## markers are drawn by CSS (::before), so they
+            stay out of the heading text that search engines and screen readers read. */}
         <h2 className="text-xl md:text-2xl font-bold text-[color:var(--text)] mb-1">
-          <span className="text-[color:var(--accent-strong)] mr-2">#</span>
+          <span aria-hidden="true" className="text-[color:var(--accent-strong)] mr-2 before:content-['#']" />
           {config.title}
         </h2>
         <p className="text-[color:var(--text-secondary)] text-[13px] mb-6">{config.subtitle}</p>
@@ -45,7 +46,7 @@ export function SEOMarkdownDoc({ config }: SEOMarkdownDocProps) {
         {config.explainerTabs.map((tab, i) => (
           <div key={tab.id} className="mb-6">
             <h3 className="text-base font-semibold text-[color:var(--text)] mb-2">
-              <span className="text-[color:var(--accent-2)] mr-2">##</span>
+              <span aria-hidden="true" className="text-[color:var(--accent-2)] mr-2 before:content-['##']" />
               {tab.title}
             </h3>
             <p className="text-[color:var(--text-secondary)] text-[13px] leading-[1.8] mb-3 pl-5">
@@ -72,7 +73,7 @@ export function SEOMarkdownDoc({ config }: SEOMarkdownDocProps) {
 
         {/* Metadata categories as a table */}
         <h3 className="text-base font-semibold text-[color:var(--text)] mb-3">
-          <span className="text-[color:var(--accent-2)] mr-2">##</span>
+          <span aria-hidden="true" className="text-[color:var(--accent-2)] mr-2 before:content-['##']" />
           {m.whatsHidden}
         </h3>
         <div className="overflow-x-auto mb-6">
@@ -110,7 +111,7 @@ export function SEOMarkdownDoc({ config }: SEOMarkdownDocProps) {
 
         {/* Supported formats */}
         <h3 className="text-base font-semibold text-[color:var(--text)] mb-3">
-          <span className="text-[color:var(--accent-2)] mr-2">##</span>
+          <span aria-hidden="true" className="text-[color:var(--accent-2)] mr-2 before:content-['##']" />
           {m.formats}
         </h3>
         <div className="flex flex-wrap gap-2 mb-6">
@@ -131,7 +132,7 @@ export function SEOMarkdownDoc({ config }: SEOMarkdownDocProps) {
 
         {/* SEO content block */}
         <h3 className="text-base font-semibold text-[color:var(--text)] mb-3">
-          <span className="text-[color:var(--accent-2)] mr-2">##</span>
+          <span aria-hidden="true" className="text-[color:var(--accent-2)] mr-2 before:content-['##']" />
           {config.seoContent.heading}
         </h3>
         <div className="space-y-3 pl-5">
