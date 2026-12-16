@@ -93,7 +93,7 @@ export const de: Messages = {
       },
       {
         question: "Verändert das Entfernen der Metadaten, wie meine Datei aussieht?",
-        answer: "Nein. Bild- und Dokumentinhalt sowie die Qualität bleiben genau gleich. Nur die versteckten Metadaten werden entfernt. Die Datei wird etwas kleiner, weil diese Metadaten fehlen (meist ein paar KB pro Foto, bei KI-Bildern mit großen C2PA-Manifesten manchmal mehr).",
+        answer: "Nein. Bild- und Dokumentinhalt sowie die Qualität bleiben genau gleich. Nur die versteckten Metadaten werden entfernt. Ob die Datei kleiner wird, hängt vom Format ab. JPEG-, PNG-, WebP-, GIF- und MP3-Dateien werden meist etwas kleiner, weil ganze Metadatenblöcke herausgenommen werden (oft ein paar KB pro Foto, bei KI-Bildern mit großen C2PA-Manifesten mehr). HEIC-, AVIF-, TIFF-, Video-, M4A-, FLAC- und WAV-Dateien behalten ihre Größe, weil die Metadaten an Ort und Stelle überschrieben werden und der Aufbau der Datei unverändert bleibt. PDFs und Office-Dateien werden neu gespeichert, ihre Größe kann sich also in beide Richtungen leicht ändern.",
       },
       {
         question: "Was ist der Unterschied zur Option „Ort entfernen“ auf meinem Handy?",
