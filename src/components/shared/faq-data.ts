@@ -28,7 +28,7 @@ export const FAQS: FAQItem[] = [
   {
     question: "Will stripping metadata change how my file looks?",
     answer:
-      "No. Image content, document content, and quality stay exactly the same. Only the hidden metadata is removed. File size will drop slightly because that metadata is no longer present (typically a few KB per photo, sometimes more for AI-generated images that carry large C2PA manifests).",
+      "No. Image content, document content, and quality stay exactly the same. Only the hidden metadata is removed. Whether the file gets smaller depends on the format. JPEG, PNG, WebP, GIF and MP3 files usually shrink a little, because whole metadata blocks are taken out (often a few KB per photo, more for AI images with large C2PA manifests). HEIC, AVIF, TIFF, video, M4A, FLAC and WAV files stay the same size, because the metadata is overwritten in place so the file's structure isn't disturbed. PDFs and Office files are saved again, so their size can change a little either way.",
   },
   {
     question: "How is this different from my phone's built-in 'remove location' option?",

@@ -93,7 +93,7 @@ export const es: Messages = {
       },
       {
         question: "¿Quitar los metadatos cambia cómo se ve mi archivo?",
-        answer: "No. El contenido de la imagen o del documento y la calidad quedan exactamente igual. Solo se eliminan los metadatos ocultos. El archivo pesa un poco menos porque esos metadatos ya no están (normalmente unos pocos KB por foto, a veces más en imágenes generadas con IA que llevan manifiestos C2PA grandes).",
+        answer: "No. El contenido de la imagen o del documento y la calidad quedan exactamente igual. Solo se eliminan los metadatos ocultos. Que el archivo pese menos depende del formato. Los JPEG, PNG, WebP, GIF y MP3 suelen pesar un poco menos, porque se quitan bloques enteros de metadatos (a menudo unos pocos KB por foto, más en imágenes de IA con manifiestos C2PA grandes). Los HEIC, AVIF, TIFF, vídeos, M4A, FLAC y WAV mantienen el mismo tamaño, porque los metadatos se sobrescriben en su sitio para no alterar la estructura del archivo. Los PDF y los archivos de Office se guardan de nuevo, así que su tamaño puede variar un poco en cualquier sentido.",
       },
       {
         question: "¿En qué se diferencia de la opción de quitar la ubicación de mi móvil?",
