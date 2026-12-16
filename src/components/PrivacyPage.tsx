@@ -597,7 +597,7 @@ export function PrivacyPage() {
           >
             <span>Effective: March 1, 2026</span>
             <span style={{ opacity: 0.4 }}>·</span>
-            <span>Last updated: December 15, 2026</span>
+            <span>Last updated: December 16, 2026</span>
           </div>
 
           {/* Content — dark card */}
