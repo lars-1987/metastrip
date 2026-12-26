@@ -241,8 +241,10 @@ function PrivacyPolicyContent() {
           MetaStrip&apos;s website as static files and delivers it through
           its network. To serve the site and protect it from attacks,
           Cloudflare processes request details such as your IP address and
-          user agent. Your files are never sent to Cloudflare, and we
-          don&apos;t use Cloudflare&apos;s request logs or analytics. See{" "}
+          user agent. Your files are never sent to Cloudflare. We don&apos;t
+          use Cloudflare&apos;s request logs. We do look at its traffic
+          totals, such as request counts, countries and error codes, to keep
+          the site running. See{" "}
           <Link
             href="https://www.cloudflare.com/privacypolicy/"
             target="_blank"
@@ -597,7 +599,7 @@ export function PrivacyPage() {
           >
             <span>Effective: March 1, 2026</span>
             <span style={{ opacity: 0.4 }}>·</span>
-            <span>Last updated: December 16, 2026</span>
+            <span>Last updated: December 27, 2026</span>
           </div>
 
           {/* Content — dark card */}
